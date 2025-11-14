@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Ficha Personal</title>
+    
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <div>
+            <h1>Ficha Personal</h1>
+            <p>Perfil de estudiante</p>
+        </div>
+        <button id="modo-oscuro-btn">🌙</button>
+    </header>
+
+<main>
+    <section class="perfil-container">
+
+        <div class="perfil-header">
+            <img src="imagenpersonal.png" alt="Foto personal">
+            <h2>Micaela Chipana</h2>
+        </div>
+
+        <nav>
+            <a href="index.html">HOME</a>
+            <a href="https://micaela7.github.io/Local-comercial/" target="_blank">Local Com</a>
+            <a href="https://micaela7.github.io/fanpage/" target="_blank">Fan Page</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+
+        <section class="contacto-form">
+            <h2>Formulario de Contacto</h2>
+
+            <form id="formulario-contacto">
+
+                <div class="form-grupo">
+                    <label for="nombre">Nombre completo:</label>
+                    <input type="text" id="nombre" placeholder="Escribe tu nombre">
+                    <p class="error-mensaje"></p>
+                </div>
+
+                <div class="form-grupo">
+                    <label for="email">Correo electrónico:</label>
+                    <input type="email" id="email" placeholder="ejemplo@gmail.com">
+                    <p class="error-mensaje"></p>
+                </div>
+
+                <div class="form-grupo">
+                    <label for="comentarios">Comentarios:</label>
+                    <textarea id="comentarios" rows="5" placeholder="Escribe tu mensaje"></textarea>
+                    <p class="error-mensaje"></p>
+                </div>
+
+                <button class="btn-enviar" type="submit">Enviar</button>
+
+            </form>
+        </section>
+
+    </section>
+</main>
+
+
+    <footer>
+        <p>© 2025 Todos los derechos reservados</p>
+        <a href="https://github.com/Micaela7/parcial.git" target="_blank">Ver en GitHub</a>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>

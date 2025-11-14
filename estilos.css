@@ -1,0 +1,302 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+header {
+    background-color: #e00070;
+    color: white;
+    padding: 20px 40px;
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 2em;
+}
+
+header p {
+    font-size: 1.1em;
+}
+
+#modo-oscuro-btn {
+    font-size: 1.5em;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+main {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.perfil-container {
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+}
+
+
+.perfil-header {
+    text-align: center;
+    padding: 30px;
+}
+
+.perfil-header img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 5px solid #eaeaea;
+    margin-bottom: 15px;
+}
+
+.perfil-header h2 {
+    font-size: 1.8em;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+nav a {
+    text-decoration: none;
+    color: #555;
+    background-color: #f0f0f0;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+nav a:hover {
+    background-color: #e0e0e0;
+    color: #333;
+}
+
+.datos-personales {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 30px;
+}
+
+.datos-personales div {
+    background-color: #fafafa;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.datos-personales p {
+    color: #888;
+    font-size: 0.9em;
+    margin-bottom: 5px;
+}
+
+.datos-personales strong {
+    font-size: 1.1em;
+}
+
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #e9ecef;
+    color: #555;
+    margin-top: 40px;
+}
+
+footer a {
+    text-decoration: none;
+    color: #333;
+    background-color: white;
+    padding: 8px 15px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-weight: bold;
+}
+
+.contacto-form {
+    padding: 30px;
+}
+
+.contacto-form h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 1.8em;
+}
+
+.form-grupo {
+    margin-bottom: 20px;
+}
+
+.form-grupo label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #555;
+}
+
+.form-grupo input,
+.form-grupo textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1em;
+}
+
+.btn-enviar {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    background-color: #e00070;
+    color: white;
+    font-size: 1.1em;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-enviar:hover {
+    background-color: #e00070;
+}
+
+.error-mensaje {
+    color: #d93025;
+    font-size: 0.9em;
+    margin-top: 5px;
+    display: none; 
+}
+
+body.dark-mode {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+body.dark-mode .perfil-container {
+    background-color: #1e1e1e;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+body.dark-mode nav a {
+    background-color: #333;
+    color: #e0e0e0;
+}
+
+body.dark-mode nav a:hover {
+    background-color: #444;
+}
+
+body.dark-mode .datos-personales div {
+    background-color: #2a2a2a;
+}
+
+body.dark-mode footer {
+    background-color: #1e1e1e;
+    color: #aaa;
+}
+
+body.dark-mode footer a {
+    background-color: #333;
+    color: #e0e0e0;
+    border-color: #555;
+}
+
+body.dark-mode .form-grupo label {
+    color: #e0e0e0;
+}
+
+body.dark-mode .form-grupo input,
+body.dark-mode .form-grupo textarea {
+    background-color: #333;
+    border-color: #555;
+    color: #e0e0e0;
+}
+
+@media (max-width: 768px) {
+    
+    header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+        padding: 20px;
+    }
+
+    main {
+        margin: 20px auto;
+        padding: 10px;
+    }
+
+    .perfil-header {
+        padding: 20px;
+    }
+
+    .perfil-header img {
+        width: 120px;
+        height: 120px;
+    }
+
+    nav {
+        flex-direction: column;
+        padding: 15px;
+        gap: 10px;
+    }
+
+    nav a {
+        text-align: center;
+    }
+
+    .datos-personales {
+        grid-template-columns: 1fr; 
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .contacto-form {
+        padding: 20px;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    
+    header h1 {
+        font-size: 1.8em;
+    }
+
+    .perfil-header h2 {
+        font-size: 1.5em;
+    }
+
+    .datos-personales div {
+        padding: 15px;
+    }
+}
